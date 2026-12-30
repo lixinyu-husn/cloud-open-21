@@ -1,0 +1,21 @@
+{
+  "key_id": "K39",
+  "generation": 1,
+  "salt": "5e6a054d696c19c8053bc30df14cae19",
+  "owner_name": "bb",
+  "owner_uid": "3ca3da23-d8c2-4e42-a7d1-1001ca920641",
+  "base_fp": "8771f633ed1c",
+  "server_repo": "lixinyu-husn/cloud-open-21",
+  "envelope": "keys/K39-gen1.enc",
+  "cron": "38 */2 * * *",
+  "concurrency_group": "eternal-K39",
+  "triad_group": "T13",
+  "triad_role": "C",
+  "peers": [
+    "K37",
+    "K38",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
